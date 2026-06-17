@@ -12,7 +12,7 @@
   var palette = [accent, accent2, accent4, accent3, muted, accent + '99', accent2 + '99'];
 
   // --- Chart 1: Company overview (bar + line combo) ---
-  var chart1 = echarts.init(document.getElementById('chart-company-overview'), null, { renderer: 'svg' });
+  var chart1 = echarts.init(document.getElementById('chart-company-overview'), null, { renderer: 'canvas' });
   chart1.setOption({
     animation: false,
     tooltip: { trigger: 'axis', appendToBody: true, axisPointer: { type: 'cross' } },
@@ -51,7 +51,7 @@
   window.addEventListener('resize', function() { chart1.resize(); });
 
   // --- Chart 2: Rating distribution (pie) ---
-  var chart2 = echarts.init(document.getElementById('chart-rating-dist'), null, { renderer: 'svg' });
+  var chart2 = echarts.init(document.getElementById('chart-rating-dist'), null, { renderer: 'canvas' });
   var ratingData = [
     { value: 8, name: 'A级' },
     { value: 11, name: 'B+级' },
@@ -80,7 +80,7 @@
   window.addEventListener('resize', function() { chart2.resize(); });
 
   // --- Chart 3: Fengxin all communities score ranking (horizontal bar) ---
-  var chart3 = echarts.init(document.getElementById('chart-fengxin-scores'), null, { renderer: 'svg' });
+  var chart3 = echarts.init(document.getElementById('chart-fengxin-scores'), null, { renderer: 'canvas' });
   var fengxinData = [
     ['华苑西区', 100], ['胡中小区', 100], ['胡桥小区（集资房）', 100],
     ['华苑东区', 96.8], ['堂前街小区', 96.8], ['奉发有言书轩', 96.8], ['柘林小区', 96.8],
@@ -117,7 +117,7 @@
   window.addEventListener('resize', function() { chart3.resize(); });
 
   // --- Chart 4: Dimension comparison (radar) ---
-  var chart4 = echarts.init(document.getElementById('chart-dimension-compare'), null, { renderer: 'svg' });
+  var chart4 = echarts.init(document.getElementById('chart-dimension-compare'), null, { renderer: 'canvas' });
   chart4.setOption({
     animation: false,
     tooltip: { appendToBody: true },
@@ -171,7 +171,7 @@
   window.addEventListener('resize', function() { chart4.resize(); });
 
   // --- Chart 5: Deduction types (horizontal bar) ---
-  var chart5 = echarts.init(document.getElementById('chart-deduction-types'), null, { renderer: 'svg' });
+  var chart5 = echarts.init(document.getElementById('chart-deduction-types'), null, { renderer: 'canvas' });
   var deductionData = [
     ['物业管理类问题反映量', 42],
     ['物业服务规范（设施/保洁/秩序）', 38],
